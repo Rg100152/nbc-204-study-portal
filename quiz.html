@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Quiz | NBC 204</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <nav class="glass-nav">
+        <a href="index.html" class="logo-text"><i data-lucide="arrow-left"></i> Back to Home</a>
+        <div class="nav-links"><a href="pyq.html">PYQ Bank</a><a href="templates.html">Templates</a></div>
+        <button class="theme-toggle" onclick="toggleTheme()"><i data-lucide="moon"></i></button>
+    </nav>
+
+    <main style="max-width: 900px; margin: 40px auto; padding: 20px;">
+        <div class="glass" style="padding: 30px; margin-bottom: 30px;">
+            <span class="tag">Quiz</span>
+            <h1 style="margin: 15px 0;">Practice Quiz</h1>
+            <p style="color: var(--text-muted);">50 MCQs across all 5 units · instant feedback &amp; explanations.</p>
+        </div>
+        <div id="quiz-container"></div>
+    </main>
+
+    <footer class="glass-footer">
+        <p>Created by <strong>Raj Gautam</strong> (<a href="https://github.com/Rg100152" target="_blank">@Rg100152</a>)</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz-engine.js"></script>
+</body>
+</html>

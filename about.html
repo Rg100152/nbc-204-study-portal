@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Creator | NBC 204</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <nav class="glass-nav">
+        <a href="index.html" class="logo-text"><i data-lucide="arrow-left"></i> Back to Home</a>
+        <div class="nav-links"><a href="quiz.html">Quiz</a></div>
+        <button class="theme-toggle" onclick="toggleTheme()"><i data-lucide="moon"></i></button>
+    </nav>
+
+    <main style="max-width: 900px; margin: 40px auto; padding: 20px;">
+        <div class="glass" style="padding: 30px; margin-bottom: 30px;">
+            <span class="tag">About</span>
+            <h1 style="margin: 15px 0;">About Creator &amp; Mission</h1>
+            <p style="color: var(--text-muted);">Raj Gautam · @Rg100152</p>
+        </div>
+
+        <div class="glass topic">
+            <h2>Creator Profile</h2>
+            <ul>
+                <li><strong>Name:</strong> Raj Gautam</li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/Rg100152" target="_blank">@Rg100152</a></li>
+                <li><strong>Role:</strong> BCA Student &amp; Open-Source Builder</li>
+                <li><strong>Mission:</strong> To keep university notes free, accessible, and high-quality for every student.</li>
+            </ul>
+        </div>
+
+        <div class="glass topic">
+            <h2>Why This Portal Is Free</h2>
+            <div class="callout">
+                "I believe education should not be locked behind paywalls. All notes, PYQs, and templates here are free for every BCA student—especially juniors—to study, share, and grow."
+            </div>
+        </div>
+
+        <div class="glass topic">
+            <h2>How to Support</h2>
+            <ol>
+                <li><i data-lucide="star"></i> <strong>Star the repository</strong> on GitHub</li>
+                <li><i data-lucide="git-fork"></i> <strong>Fork</strong> it to create your own notes</li>
+                <li><i data-lucide="bug"></i> <strong>Report typos</strong> via GitHub Issues</li>
+                <li><i data-lucide="file-pen"></i> <strong>Contribute</strong> notes via Pull Requests</li>
+            </ol>
+        </div>
+
+        <div class="glass topic">
+            <h2>Contribution Guide</h2>
+            <ol>
+                <li>Fork the repository</li>
+                <li>Create a new branch: <code>git checkout -b fix-typo-unit1</code></li>
+                <li>Make changes</li>
+                <li>Commit: <code>git commit -m "Fixed typo in Unit 1"</code></li>
+                <li>Push: <code>git push origin fix-typo-unit1</code></li>
+                <li>Open a Pull Request</li>
+            </ol>
+        </div>
+    </main>
+
+    <footer class="glass-footer">
+        <p>Created by <strong>Raj Gautam</strong> (<a href="https://github.com/Rg100152" target="_blank">@Rg100152</a>)</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
