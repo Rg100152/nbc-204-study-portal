@@ -1,5 +1,9 @@
 # NBC 204 – Professional Communication Study Portal
 
+<p align="center">
+  <img src="assets/banner.jpg" alt="NBC 204 Professional Communication Study Portal Banner" width="100%" />
+</p>
+
 > A free, open-source study portal for **NBC 204 (Professional Communication)**, BCA 2nd Semester, VBSPU. Built with a modern glassmorphism UI, dark mode, interactive quiz, PYQ bank, and copy-paste templates.
 
 ![NBC 204 Banner](https://img.shields.io/badge/Subject-NBC%20204-purple) ![Semester](https://img.shields.io/badge/Semester-BCA%202nd%20Sem-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-orange)
